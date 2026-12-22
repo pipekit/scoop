@@ -1,12 +1,12 @@
 {
-    "version": "9.2.0",
+    "version": "9.2.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pipekit/cli/releases/download/v9.2.0/cli_9.2.0_windows_amd64.zip",
+            "url": "https://github.com/pipekit/cli/releases/download/v9.2.1/cli_9.2.1_windows_amd64.zip",
             "bin": [
                 "pipekit.exe"
             ],
-            "hash": "42c25f2b74159a55f43c26aa230da2952fe1572114fbf8661b10416e51f8be6f"
+            "hash": "59f2b2a98e225926a8703526839d1d4246d1bead4e55335a5259eacaae3f5fe8"
         }
     },
     "homepage": "https://pipekit.io/",
